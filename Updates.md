@@ -11,7 +11,7 @@ You can now say things before "play" (Same for "download") without Happy searchi
   New: Playing mr. robot theme.
   
  Secondly: 
- You need to use the wake word "happy". 
+ You need to use the wake word "happy".                                                                                         
  
  Lastly:
  Reformatted some of Happy's code
