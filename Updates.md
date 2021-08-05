@@ -30,4 +30,12 @@ Lastly: I reformatted some of my code, so you can say multiple command words in 
 
 ***
 
+## Update 4:
+
+First of all: I added a search function. This function will open a google page about the subject you requested. e.g. "Search paul walker" it will then search 'Paul walker' on google
+
+Lastly: I reformatted some code.
+
+***
+
 
