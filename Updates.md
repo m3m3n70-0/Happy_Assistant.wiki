@@ -38,4 +38,10 @@ Lastly: I reformatted some code.
 
 ***
 
+## Update 5: 
+
+Added a Calculator function :)
+
+***
+
 
